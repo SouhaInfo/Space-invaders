@@ -2,7 +2,8 @@
 
 Clone simple de **Space Invaders** réalisé en C++17 avec SFML, dans le cadre du cours de Programmation Orientée Objet.
 
-![Démo du jeu](docs/demo.gif)
+<img width="882" height="576" alt="tp3_spaceinvaders" src="https://github.com/user-attachments/assets/f620dc82-5dc5-476e-9899-054a282dbab7" />
+
 
 ## Fonctionnalités
 
