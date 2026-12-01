@@ -29,3 +29,8 @@ Clone simple de **Space Invaders** réalisé en C++17 avec SFML, dans le cadre d
 - `invader` : se déplace et descend aux bords
 - `jeu` : gère le joueur, les invaders, les projectiles et les collisions
 
+## Lancer le jeu
+
+Nécessite SFML 2. Ouvrir `CMakeLists.txt` dans Qt Creator, compiler puis exécuter.
+
+Le fichier `sprites.png` doit être dans le dossier de build (là où le jeu est exécuté), sinon le jeu ne se lance pas.
