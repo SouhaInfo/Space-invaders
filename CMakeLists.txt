@@ -1,0 +1,10 @@
+cmake_minimum_required(VERSION 3.31)
+project(sisfml LANGUAGES CXX)
+
+find_package(SFML COMPONENTS graphics window system)
+add_executable(sisfml invaders.cc main.cc)
+target_link_libraries(sisfml PRIVATE sfml-graphics sfml-window sfml-system)
+target_compile_features(sisfml PRIVATE cxx_std_17)
+if (CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
+  target_compile_options(sisfml PRIVATE -Wall -Wpedantic)
+endif()
