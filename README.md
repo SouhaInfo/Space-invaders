@@ -28,5 +28,3 @@ Clone simple de **Space Invaders** réalisé en C++17 avec SFML, dans le cadre d
 - `invader` : se déplace et descend aux bords
 - `jeu` : gère le joueur, les invaders, les projectiles et les collisions
 
-## Auteur
-
