@@ -30,4 +30,3 @@ Clone simple de **Space Invaders** réalisé en C++17 avec SFML, dans le cadre d
 
 ## Auteur
 
-Sarah Cherifi
